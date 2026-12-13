@@ -1,0 +1,26 @@
+{
+  "name": "hpl-season-2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+ "scripts": {
+  "dev": "netlify dev",
+  "vite": "vite --host 127.0.0.1 --port 5173 --strictPort",
+  "build": "vite build"
+},
+  "dependencies": {
+    "@netlify/blobs": "^11.1.7",
+    "lucide-react": "^1.66.0",
+    "motion": "^14.14.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.4",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^5.0.0",
+    "netlify-cli": "^27.20.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^6.0.0"
+  }
+}
