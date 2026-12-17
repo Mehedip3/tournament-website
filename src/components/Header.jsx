@@ -16,6 +16,8 @@ export default function Header({ page, setPage }) {
     { name: "হোম", target: "home" },
     { name: "রেজিস্ট্রেশন", target: "register" },
     { name: "আবেদনের অবস্থা", target: "status" },
+    { name: "টিম মালিক", target: "owner" },
+    { name: "ফি যাচাই", target: "owner-status" },
   ];
 
   return (

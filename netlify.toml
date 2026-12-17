@@ -1,9 +1,12 @@
+
 [build]
   command = "npm run build"
   publish = "dist"
 
 [functions]
   directory = "netlify/functions"
+
+# PLAYER API
 
 [[redirects]]
   from = "/api/register"
@@ -59,6 +62,38 @@
   from = "/api/delete-all"
   to = "/.netlify/functions/api"
   status = 200
+
+# TEAM OWNER API
+
+[[redirects]]
+  from = "/api/owner-register"
+  to = "/.netlify/functions/api?action=ownerregister"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/owner-admin"
+  to = "/.netlify/functions/api?action=owneradmin"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/owner-payment"
+  to = "/.netlify/functions/api?action=ownerpayment"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/owner-status"
+  to = "/.netlify/functions/api?action=ownerstatus"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/owner-delete"
+  to = "/.netlify/functions/api?action=ownerdelete"
+  status = 200
+  force = true
 
 [dev]
   command = "npm run vite"
